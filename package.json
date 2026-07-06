@@ -1,0 +1,20 @@
+{
+  "name": "air-chatbot",
+  "version": "1.0.0",
+  "description": "A Chatbot Application using Hugging Face Inference API",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/inference": "^4.13.21",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "keywords": []
+}
